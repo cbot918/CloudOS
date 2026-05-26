@@ -1,0 +1,7 @@
+.env
+.next/
+node_modules/
+workspaces/
+repos/
+build/
+*.log

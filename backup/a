@@ -1,0 +1,2 @@
+ - 預設 OpenRouter 模型挑哪顆（plan/analyze 用一顆、Aider build 用一顆 coding 模型，可分開設）。
+ - Aider 產出不穩時是否升級到 OpenHands。
